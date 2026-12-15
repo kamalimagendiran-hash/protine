@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Protein Bites | Homemade Protein Foods</title>
+
+    <meta name="description" content="Fresh homemade paneer protein snacks, moong dal snacks and protein dosa batter in Chennai.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ANIMATED BACKGROUND -->
+<div class="animated-bg" aria-hidden="true">
+    <span class="blob blob-one"></span>
+    <span class="blob blob-two"></span>
+    <span class="blob blob-three"></span>
+    <span class="blob blob-four"></span>
+    <span class="blob blob-five"></span>
+    <span class="leaf leaf-one"></span>
+    <span class="leaf leaf-two"></span>
+    <span class="leaf leaf-three"></span>
+</div>
+
+<!-- HEADER -->
+<header>
+    <div class="wrap header-inner">
+        <a href="#" class="logo">🌿 Protein Bites</a>
+
+        <button class="cartbtn" id="open">
+            <img class="cart-icon" src="img/chicken-piece.png" alt="">
+            <span>(<span id="cnt">0</span>)</span>
+        </button>
+    </div>
+</header>
+
+<div class="product-ticker" aria-hidden="true">
+    <div class="ticker-track">
+        <span>FRESH BATCHES</span><i>✳</i>
+        <span>PROTEIN-PACKED</span><i>✳</i>
+        <span>MADE IN CHENNAI</span><i>✳</i>
+        <span>GOOD FOOD, EVERY DAY</span><i>✳</i>
+        <span>FRESH BATCHES</span><i>✳</i>
+        <span>PROTEIN-PACKED</span><i>✳</i>
+        <span>MADE IN CHENNAI</span><i>✳</i>
+        <span>GOOD FOOD, EVERY DAY</span><i>✳</i>
+    </div>
+</div>
+
+<!-- MAIN -->
+<main class="wrap">
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">FRESH • HOMEMADE • NUTRITIOUS</span>
+
+            <h1>
+                Homemade food,
+                <span>high in protein.</span>
+            </h1>
+
+            <p class="sub">
+                Fresh paneer and moong dal snacks and protein-boosted
+                dosa batter, made in small batches in Chennai.
+            </p>
+
+            <a class="btn" href="#products">Explore Products ↗</a>
+
+            <div class="hero-features">
+                <span>✓ Freshly Made</span>
+                <span>✓ Small Batches</span>
+                <span>✓ Easy Ordering</span>
+            </div>
+        </div>
+
+        <div class="heroimg">
+            <img class="hero-food" src="img/bowl.png" alt="A bowl of fresh fruit, berries and oats" fetchpriority="high">
+            <span class="hero-sticker">Eat Better<br>Feel Better</span>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products">
+        <div class="section-heading">
+            <span class="eyebrow">OUR COLLECTION</span>
+            <h2>Good food. Better nutrition.</h2>
+            <p>Simple ingredients, delicious taste.</p>
+        </div>
+
+        <div class="grid product-grid" id="grid"></div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section>
+        <div class="section-heading">
+            <span class="eyebrow">WHY PROTEIN BITES</span>
+            <h2>Food made with care.</h2>
+        </div>
+
+        <div class="grid why-grid">
+            <div class="card">
+                <img class="feature-image" src="img/protine%20option.png" alt="Protein-focused meal with fresh ingredients" loading="lazy">
+                <h3>Protein Focused</h3>
+                <p>Paneer and moong dal based food options.</p>
+            </div>
+
+            <div class="card">
+                <img class="feature-image" src="img/home%20packing.png" alt="Fresh meals packed for home delivery" loading="lazy">
+                <h3>Homemade Freshness</h3>
+                <p>Prepared in small batches with care.</p>
+            </div>
+
+            <div class="card">
+                <img class="feature-image" src="img/selected%20ingendient.png" alt="Freshly selected ingredients" loading="lazy">
+                <h3>Simple Ingredients</h3>
+                <p>Thoughtfully selected ingredients.</p>
+            </div>
+
+            <div class="card">
+                <img class="feature-image" src="img/Delivery_chennai.webp" alt="Delivery service across Chennai" loading="lazy">
+                <h3>Chennai Delivery</h3>
+                <p>Contact us to confirm your delivery area.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMBO OFFERS -->
+    <section class="combo-section" id="combos">
+        <div class="section-heading">
+            <span class="eyebrow">COMBO OFFERS</span>
+            <h2>Choose Your Combo</h2>
+            <p>Snack more, save more. Freshly packed in limited batches.</p>
+        </div>
+
+        <div class="combo-grid" id="combo-grid"></div>
+
+        <div class="combo-builder">
+            <div class="builder-heading">
+                <span class="eyebrow">MADE YOUR WAY</span>
+                <h3>Build Your Own Combo</h3>
+                <p>Customize your snack box with the quantities you want.</p>
+            </div>
+
+            <div class="builder-products" id="builder-products"></div>
+
+            <div class="builder-footer">
+                <p>Selected items: <strong id="custom-count">0</strong> <span aria-hidden="true">·</span> Box total: <strong id="custom-total">₹0</strong></p>
+                <button class="btn" type="button" id="add-all-to-cart">Add All to Cart</button>
+            </div>
+
+            <p class="combo-service-note">Gift a snack box or request a weekly snack plan at checkout.</p>
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section>
+        <div class="section-heading">
+            <span class="eyebrow">CUSTOMER LOVE</span>
+            <h2>Made for everyday goodness.</h2>
+        </div>
+
+        <div class="grid">
+            <div class="card review">
+                <div class="stars">★★★★★</div>
+                <p>"Sample review: Tasty and filling. Perfect post-workout snack!"</p>
+                <span class="meta">Sample Customer · Chennai</span>
+            </div>
+
+            <div class="card review">
+                <div class="stars">★★★★★</div>
+                <p>"Sample review: The protein dosa batter saves me so much time."</p>
+                <span class="meta">Sample Customer · Chennai</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about">
+        <div class="about-content">
+            <span class="eyebrow">OUR STORY</span>
+            <h2>Healthy eating, made simple.</h2>
+            <p>
+                We started Protein Bites to make nutritious eating
+                simple and tasty. Our goal is to bring convenient
+                homemade food options to your everyday routine.
+            </p>
+        </div>
+        <div class="about-icon">🌿</div>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+        <div class="section-heading">
+            <span class="eyebrow">NEED HELP?</span>
+            <h2>Frequently asked questions</h2>
+        </div>
+
+        <div class="faq-list">
+            <details>
+                <summary>Where do you deliver?</summary>
+                <p>Currently serving selected areas in Chennai. Contact us to confirm.</p>
+            </details>
+
+            <details>
+                <summary>What is the shelf life?</summary>
+                <p>Please contact us for product-specific storage and shelf-life details.</p>
+            </details>
+
+            <details>
+                <summary>How do I pay?</summary>
+                <p>Payment details will be shared after your order is confirmed.</p>
+            </details>
+
+            <details>
+                <summary>What is the minimum order?</summary>
+                <p>The minimum order value is displayed in your cart.</p>
+            </details>
+        </div>
+    </section>
+
+</main>
+
+<div id="combo-modal" aria-hidden="true">
+    <div class="combo-modal-panel" role="dialog" aria-modal="true" aria-labelledby="combo-modal-title">
+        <button class="combo-modal-close" id="combo-close" type="button" aria-label="Close combo details">×</button>
+        <div id="combo-modal-content"></div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="wrap footer-inner">
+        <div>
+            <div class="logo footer-logo">🌿 Protein Bites</div>
+            <p>Simple food. Better everyday choices.</p>
+        </div>
+
+        <div class="footer-contact">
+            <p>WhatsApp: +91 90000 00000</p>
+            <p>Instagram: @yourhandle</p>
+            <p>Chennai, Tamil Nadu</p>
+        </div>
+
+        <p class="copyright">© 2026 Protein Bites. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="wa" id="wafloat" href="#" target="_blank" rel="noopener">
+    💬 WhatsApp
+</a>
+
+<!-- CART DRAWER -->
+<div id="drawer">
+    <div class="panel">
+
+        <div class="cart-header">
+            <h2><img class="cart-icon" src="img/chicken-piece.png" alt=""> </h2>
+            <button class="x" id="close" aria-label="Close cart">×</button>
+        </div>
+
+        <div id="items"></div>
+
+        <div class="total">
+            <span>Total</span>
+            <span id="total">₹0</span>
+        </div>
+
+        <div class="note" id="minnote"></div>
+
+        <div class="checkout">
+            <label for="name">Your name</label>
+            <input id="name" type="text" placeholder="Enter your name">
+
+            <label for="addr">Delivery address</label>
+            <textarea id="addr" rows="3" placeholder="Enter your delivery address"></textarea>
+
+            <label class="checkout-check">
+                <input id="weeklyPlan" type="checkbox">
+                <span>Request a weekly snack plan <small>We'll confirm availability on WhatsApp; no automatic billing.</small></span>
+            </label>
+
+            <label class="checkout-check">
+                <input id="giftBox" type="checkbox">
+                <span>Gift a Snack Box</span>
+            </label>
+
+            <label for="giftRecipient">Gift recipient</label>
+            <input id="giftRecipient" type="text" placeholder="Recipient name (if gifting)">
+
+            <label for="giftMessage">Gift note <span class="note">(optional)</span></label>
+            <textarea id="giftMessage" rows="2" placeholder="Add a short message"></textarea>
+
+            <button class="btn checkout-btn" id="send">
+                Send Order on WhatsApp ↗
+            </button>
+        </div>
+
+        <p class="note">Payment details will be shared after order confirmation.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
